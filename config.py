@@ -1,0 +1,6 @@
+# Configuration constants
+N = 64
+BATCH_SIZE = 1024
+EPOCHS = 150
+STEPS_PER_EPOCH = 300
+LEARNING_RATE = 0.0008
